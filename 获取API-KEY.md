@@ -21,6 +21,7 @@ Skyline需要手动输入KEY以从[和风天气](https://dev.qweather.com/)获�
    > **注意**:不要随意泄露你的KEY！
 
 6. 打开应用，转到**侧边栏-设置-数据-和风天气**，将你获取到的KEY粘贴在对话框中(Public ID是可选的)
+
 ![image](https://github.com/zxbmmmmmmmmm/FluentWeather/assets/96322503/8c020303-6d20-40a2-876d-2fba0593e337)
 
    完成后重启应用，即可正常使用和风天气的数据。
