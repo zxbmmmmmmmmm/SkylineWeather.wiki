@@ -1,9 +1,6 @@
-默认情况下，FluentWeather需要手动输入KEY以从数据提供商获取数据。
+Skyline需要手动输入KEY以从[和风天气](https://dev.qweather.com/)获取数据
 
-目前可用的数据提供商有: 
-
-- 和风天气(详情可见[和风天气开发服务](https://dev.qweather.com/))
-
+>若不想输入KEY，可以将数据提供商更改为Open-Meteo
 
 ### 免费KEY
 
@@ -23,20 +20,15 @@
 
    > **注意**:不要随意泄露你的KEY！
 
-6. 打开应用，转到**侧边栏-设置-和风天气**，将你获取到的KEY粘贴在KET 和GeoApiKEY中。
-   ![image](https://github.com/zxbmmmmmmmmm/FluentWeather/assets/96322503/c0996547-cac2-4d3b-be6e-a60a0b980ab6)
+6. 打开应用，转到**侧边栏-设置-数据-和风天气**，将你获取到的KEY粘贴在对话框中(Public ID是可选的)
+![image](https://github.com/zxbmmmmmmmmm/FluentWeather/assets/96322503/8c020303-6d20-40a2-876d-2fba0593e337)
 
-
-   完成后重启应用，就可以正常使用FluentWeather了。
+   完成后重启应用，即可正常使用和风天气的数据。
 
 ### 付费KEY
 
-如果还需要更多高级功能，你还可以购买和风天气的付费KEY
+如果还需要更多高级功能（台风追踪/30日预报等），你还可以购买和风天气的付费KEY
 
-> 将域名更改为 api.qweather.com 以使用付费KEY获取数据
-> 
-> ![image](https://github.com/zxbmmmmmmmmm/FluentWeather/assets/96322503/32bf04bc-f858-4615-961e-423df4e514e8)
+充值一定金额并在创建项目时选择“标准订阅(按量计费)”即可
 
-KEY获取教程同上
-
-需要充值一定金额并在创建项目时选择“标准订阅(按量计费)”
+Skyline将自动检测当前KEY的订阅模式
